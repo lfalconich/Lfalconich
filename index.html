@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio 3D</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Fondo animado de gradiente -->
+    <div class="gradient-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">TU NOMBRE</a>
+            <div class="nav-links">
+                <a href="#reel">Reel</a>
+                <a href="#projects">Proyectos</a>
+                <a href="#about">Sobre mí</a>
+                <a href="#contact">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section con Video Reel -->
+    <section id="reel" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Artista 3D</span>
+                <span class="title-line">& Diseñador</span>
+            </h1>
+            <p class="hero-subtitle">Creando experiencias visuales inmersivas</p>
+        </div>
+        <div class="video-container glass-card">
+            <!-- Placeholder para video -->
+            <div class="video-placeholder">
+                <div class="play-icon">
+                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                        <circle cx="40" cy="40" r="38" stroke="white" stroke-width="2" opacity="0.5"/>
+                        <path d="M32 25L55 40L32 55V25Z" fill="white"/>
+                    </svg>
+                </div>
+                <div class="placeholder-text">DEMO REEL 2025</div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Sección de Proyectos -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Proyectos Destacados</h2>
+            
+            <div class="projects-grid">
+                <!-- Proyecto 1 -->
+                <div class="project-card glass-card" data-project="1">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span class="placeholder-icon">🎬</span>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Character Animation</h3>
+                                <p>Modelado 3D • Texturizado • Rendering</p>
+                                <a href="#" class="btn-view">Ver Detalles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="project-card glass-card" data-project="2">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span class="placeholder-icon">🎮</span>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Game Asset Design</h3>
+                                <p>Rigging • Animación • VFX</p>
+                                <a href="#" class="btn-view">Ver Detalles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="project-card glass-card" data-project="3">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span class="placeholder-icon">🏛️</span>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Entorno Arquitectónico</h3>
+                                <p>Modelado • Iluminación • Post-producción</p>
+                                <a href="#" class="btn-view">Ver Detalles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 4 -->
+                <div class="project-card glass-card" data-project="4">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <span class="placeholder-icon">📦</span>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Producto 3D</h3>
+                                <p>Modelado • Materiales • Rendering comercial</p>
+                                <a href="#" class="btn-view">Ver Detalles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 5 -->
+                <div class="project-card glass-card" data-project="5">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <span class="placeholder-icon">✨</span>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Motion Graphics</h3>
+                                <p>Diseño • Animación • Composición</p>
+                                <a href="#" class="btn-view">Ver Detalles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 6 -->
+                <div class="project-card glass-card" data-project="6">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <span class="placeholder-icon">🎨</span>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Concept Art 3D</h3>
+                                <p>Sculpting • Design • Presentación</p>
+                                <a href="#" class="btn-view">Ver Detalles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre mí -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content glass-card">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre mí</h2>
+                    <p>Artista 3D especializado en modelado, texturizado y rendering para proyectos de cine y publicidad. Con experiencia en Maya, Houdini, ZBrush y Unreal Engine.</p>
+                    <div class="skills-grid">
+                        <div class="skill-item glass-card">
+                            <div class="skill-icon">🔷</div>
+                            <h4>Modelado 3D</h4>
+                            <p>Maya, ZBrush, Blender</p>
+                        </div>
+                        <div class="skill-item glass-card">
+                            <div class="skill-icon">🎨</div>
+                            <h4>Texturizado</h4>
+                            <p>Substance Painter, Mari</p>
+                        </div>
+                        <div class="skill-item glass-card">
+                            <div class="skill-icon">💡</div>
+                            <h4>Rendering</h4>
+                            <p>Arnold, V-Ray, Redshift</p>
+                        </div>
+                        <div class="skill-item glass-card">
+                            <div class="skill-icon">⚡</div>
+                            <h4>Real-time</h4>
+                            <p>Unreal Engine, Unity</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-card glass-card">
+                <h2 class="section-title">Trabajemos Juntos</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <a href="mailto:tu@email.com" class="contact-link">tu@email.com</a>
+                        <div class="social-links">
+                            <a href="#" class="social-link glass-button">Instagram</a>
+                            <a href="#" class="social-link glass-button">ArtStation</a>
+                            <a href="#" class="social-link glass-button">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Tu Nombre. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
